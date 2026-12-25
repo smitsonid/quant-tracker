@@ -22,7 +22,6 @@
   --accent: #6c5ce7;
   --accent2: #a29bfe;
   --green: #00cec9;
-  --green-dim: #0a3d3c;
   --amber: #fdcb6e;
   --red: #e17055;
   --stage1: #00b894;
@@ -63,17 +62,8 @@ html, body {
   align-items: flex-start;
 }
 
-.header-left h1 {
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: -0.5px;
-}
-
-.header-sub {
-  font-size: 13px;
-  color: var(--text2);
-  margin-top: 2px;
-}
+.header-left h1 { font-size: 22px; font-weight: 700; letter-spacing: -0.5px; }
+.header-sub { font-size: 13px; color: var(--text2); margin-top: 2px; }
 
 .sync-badge {
   display: flex;
@@ -90,16 +80,8 @@ html, body {
   -webkit-tap-highlight-color: transparent;
 }
 
-.sync-badge .dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--red);
-}
-
-.sync-badge.connected .dot {
-  background: var(--green);
-}
+.sync-badge .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--red); }
+.sync-badge.connected .dot { background: var(--green); }
 
 .stats {
   display: grid;
@@ -109,26 +91,9 @@ html, body {
   flex-shrink: 0;
 }
 
-.stat-card {
-  background: var(--card);
-  border-radius: 12px;
-  padding: 14px;
-  text-align: center;
-}
-
-.stat-value {
-  font-family: var(--mono);
-  font-size: 26px;
-  font-weight: 700;
-}
-
-.stat-label {
-  font-size: 11px;
-  color: var(--text2);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  margin-top: 2px;
-}
+.stat-card { background: var(--card); border-radius: 12px; padding: 14px; text-align: center; }
+.stat-value { font-family: var(--mono); font-size: 26px; font-weight: 700; }
+.stat-label { font-size: 11px; color: var(--text2); text-transform: uppercase; letter-spacing: 0.5px; margin-top: 2px; }
 
 .ring-container {
   display: flex;
@@ -139,271 +104,133 @@ html, body {
   flex-shrink: 0;
 }
 
-.ring-wrap {
-  position: relative;
-  width: 100px;
-  height: 100px;
-}
-
+.ring-wrap { position: relative; width: 100px; height: 100px; }
 .ring-wrap svg { transform: rotate(-90deg); }
 .ring-wrap .ring-bg { fill: none; stroke: var(--border); stroke-width: 8; }
 .ring-wrap .ring-fg { fill: none; stroke: var(--accent); stroke-width: 8; stroke-linecap: round; transition: stroke-dashoffset 0.6s ease; }
 
 .ring-pct {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--mono);
-  font-size: 22px;
-  font-weight: 700;
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--mono); font-size: 22px; font-weight: 700;
 }
 
 .stage-rings { display: flex; flex-direction: column; gap: 8px; }
-
-.mini-ring-row {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 12px;
-  color: var(--text2);
-}
-
+.mini-ring-row { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text2); }
 .mini-bar-track { width: 60px; height: 5px; background: var(--border); border-radius: 3px; overflow: hidden; }
 .mini-bar-fill { height: 100%; border-radius: 3px; transition: width 0.4s ease; }
 .mini-label { width: 80px; }
 
 .tabs {
-  display: flex;
-  gap: 4px;
-  padding: 0 20px;
-  flex-shrink: 0;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
+  display: flex; gap: 4px; padding: 0 20px; flex-shrink: 0;
+  overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none;
 }
 .tabs::-webkit-scrollbar { display: none; }
 
 .tab-btn {
-  font-family: var(--font);
-  font-size: 13px;
-  font-weight: 600;
-  padding: 8px 14px;
-  border-radius: 8px;
-  border: none;
-  background: transparent;
-  color: var(--text2);
-  cursor: pointer;
-  white-space: nowrap;
-  transition: all 0.15s;
-  -webkit-tap-highlight-color: transparent;
+  font-family: var(--font); font-size: 13px; font-weight: 600;
+  padding: 8px 14px; border-radius: 8px; border: none;
+  background: transparent; color: var(--text2); cursor: pointer;
+  white-space: nowrap; transition: all 0.15s; -webkit-tap-highlight-color: transparent;
 }
-
 .tab-btn.active { background: var(--accent); color: #fff; }
 
-.week-list {
-  flex: 1;
-  overflow-y: auto;
-  padding: 12px 20px 24px;
-  -webkit-overflow-scrolling: touch;
-}
+.week-list { flex: 1; overflow-y: auto; padding: 12px 20px 24px; -webkit-overflow-scrolling: touch; }
 
 .week-card {
-  background: var(--card);
-  border-radius: 14px;
-  margin-bottom: 12px;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  transition: border-color 0.2s;
+  background: var(--card); border-radius: 14px; margin-bottom: 12px;
+  overflow: hidden; border: 1px solid var(--border); transition: border-color 0.2s;
 }
-
 .week-card.done { border-color: var(--green); background: var(--bg3); }
 
 .week-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 14px 16px;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-  user-select: none;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 16px; cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none;
 }
 
 .week-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
 
 .week-num {
-  font-family: var(--mono);
-  font-size: 11px;
-  font-weight: 500;
-  color: var(--text2);
-  background: var(--bg2);
-  padding: 3px 8px;
-  border-radius: 6px;
-  white-space: nowrap;
+  font-family: var(--mono); font-size: 11px; font-weight: 500; color: var(--text2);
+  background: var(--bg2); padding: 3px 8px; border-radius: 6px; white-space: nowrap;
 }
 
-.week-name {
-  font-size: 15px;
-  font-weight: 600;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
+.week-name { font-size: 15px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .week-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 
 .week-progress-pill {
-  font-family: var(--mono);
-  font-size: 12px;
-  color: var(--text2);
-  background: var(--bg2);
-  padding: 3px 10px;
-  border-radius: 10px;
+  font-family: var(--mono); font-size: 12px; color: var(--text2);
+  background: var(--bg2); padding: 3px 10px; border-radius: 10px;
 }
 
 .week-chevron { color: var(--text2); transition: transform 0.2s; font-size: 14px; }
 .week-card.open .week-chevron { transform: rotate(90deg); }
-
 .week-tasks { display: none; padding: 0 16px 14px; }
 .week-card.open .week-tasks { display: block; }
 
-.task-row {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  padding: 10px 0;
-  border-top: 1px solid var(--border);
-}
+.task-row { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; border-top: 1px solid var(--border); }
 
 .task-cb {
-  width: 22px;
-  height: 22px;
-  border-radius: 6px;
-  border: 2px solid var(--border);
-  background: transparent;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  margin-top: 1px;
-  transition: all 0.15s;
+  width: 22px; height: 22px; border-radius: 6px; border: 2px solid var(--border);
+  background: transparent; cursor: pointer; display: flex; align-items: center;
+  justify-content: center; flex-shrink: 0; margin-top: 1px; transition: all 0.15s;
   -webkit-tap-highlight-color: transparent;
 }
-
 .task-cb.checked { background: var(--green); border-color: var(--green); }
 .task-cb.checked::after { content: '✓'; color: #fff; font-size: 13px; font-weight: 700; }
 
 .task-text { font-size: 14px; line-height: 1.5; color: var(--text); flex: 1; }
-.task-row.checked .task-text { color: var(--text2); text-decoration: line-through; text-decoration-color: var(--text2); }
+.task-row.checked .task-text { color: var(--text2); text-decoration: line-through; }
 
 .streak-bar {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 10px 20px;
-  flex-shrink: 0;
-  background: var(--bg2);
-  border-top: 1px solid var(--border);
-  font-size: 13px;
-  color: var(--text2);
+  display: flex; align-items: center; gap: 6px; padding: 10px 20px;
+  flex-shrink: 0; background: var(--bg2); border-top: 1px solid var(--border);
+  font-size: 13px; color: var(--text2);
 }
-
 .streak-bar .flame { font-size: 16px; }
 .streak-count { font-family: var(--mono); font-weight: 600; color: var(--amber); }
 
-/* ---- Setup Modal ---- */
+/* Modal */
 .modal-overlay {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.7);
-  z-index: 100;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
+  display: none; position: fixed; inset: 0;
+  background: rgba(0,0,0,0.7); z-index: 100;
+  align-items: center; justify-content: center; padding: 20px;
 }
 .modal-overlay.show { display: flex; }
 
 .modal {
-  background: var(--bg2);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 28px 24px;
-  max-width: 460px;
-  width: 100%;
-  max-height: 90vh;
-  overflow-y: auto;
+  background: var(--bg2); border: 1px solid var(--border); border-radius: 16px;
+  padding: 28px 24px; max-width: 460px; width: 100%; max-height: 90vh; overflow-y: auto;
 }
-
 .modal h2 { font-size: 18px; font-weight: 700; margin-bottom: 4px; }
 .modal p { font-size: 13px; color: var(--text2); line-height: 1.6; margin-bottom: 16px; }
 .modal ol { font-size: 13px; color: var(--text2); line-height: 1.8; margin: 0 0 16px 20px; }
-.modal ol a { color: var(--accent2); }
 .modal label { font-size: 13px; font-weight: 600; display: block; margin-bottom: 6px; }
 
-.modal textarea {
-  width: 100%;
-  height: 120px;
-  background: var(--bg);
-  color: var(--text);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 12px;
-  font-family: var(--mono);
-  font-size: 12px;
-  resize: vertical;
-  margin-bottom: 16px;
+.modal input[type="text"] {
+  width: 100%; background: var(--bg); color: var(--text);
+  border: 1px solid var(--border); border-radius: 10px;
+  padding: 12px; font-family: var(--mono); font-size: 13px; margin-bottom: 16px;
 }
+.modal input:focus { outline: none; border-color: var(--accent); }
 
-.modal textarea:focus { outline: none; border-color: var(--accent); }
-
-.modal-actions {
-  display: flex;
-  gap: 10px;
-  justify-content: flex-end;
-}
+.modal-actions { display: flex; gap: 10px; justify-content: flex-end; }
 
 .btn {
-  font-family: var(--font);
-  font-size: 14px;
-  font-weight: 600;
-  padding: 10px 20px;
-  border-radius: 10px;
-  border: none;
-  cursor: pointer;
+  font-family: var(--font); font-size: 14px; font-weight: 600;
+  padding: 10px 20px; border-radius: 10px; border: none; cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
-
 .btn-primary { background: var(--accent); color: #fff; }
 .btn-primary:hover { background: var(--accent2); }
 .btn-secondary { background: var(--card); color: var(--text2); border: 1px solid var(--border); }
 .btn-danger { background: transparent; color: var(--red); border: 1px solid var(--red); }
 
-.modal .error-msg {
-  color: var(--red);
-  font-size: 12px;
-  margin-bottom: 12px;
-  display: none;
-}
-
-.modal .success-msg {
-  color: var(--green);
-  font-size: 13px;
-  font-weight: 600;
-  text-align: center;
-  padding: 12px;
-  display: none;
-}
+.error-msg { color: var(--red); font-size: 12px; margin-bottom: 12px; display: none; }
+.success-msg { color: var(--green); font-size: 13px; font-weight: 600; text-align: center; padding: 12px; display: none; }
 
 @media (min-width: 768px) {
   .app { max-width: 520px; margin: 0 auto; border-left: 1px solid var(--border); border-right: 1px solid var(--border); }
-}
-
-@media (min-width: 1024px) {
-  .header-left h1 { font-size: 26px; }
-  .stat-value { font-size: 30px; }
 }
 </style>
 </head>
@@ -416,7 +243,7 @@ html, body {
     </div>
     <div class="sync-badge" id="syncBadge" onclick="showSetup()">
       <span class="dot"></span>
-      <span id="syncLabel">Offline</span>
+      <span id="syncLabel">Local only</span>
     </div>
   </div>
 
@@ -447,41 +274,36 @@ html, body {
 <!-- Setup Modal -->
 <div class="modal-overlay" id="setupModal">
   <div class="modal">
-    <h2 id="modalTitle">Cloud Sync Setup</h2>
-    <p>Sync your progress across all devices in real time. One-time setup (free, no credit card):</p>
+    <h2>Sync Setup</h2>
+    <p>Sync progress across devices via your GitHub repo. One-time setup:</p>
     <ol>
-      <li>Go to <a href="https://console.firebase.google.com" target="_blank" rel="noopener">Firebase Console</a></li>
-      <li>Click <strong>Create a project</strong> → name it anything (e.g. "quant-tracker")</li>
-      <li>Disable Google Analytics (not needed) → Create</li>
-      <li>Click <strong>Build → Firestore Database</strong> → Create database → Start in <strong>test mode</strong> → Done</li>
-      <li>Click <strong>⚙ Project Settings</strong> → scroll to "Your apps" → click the <strong>&lt;/&gt;</strong> (Web) icon</li>
-      <li>Name it anything → Register → Copy the <code>firebaseConfig</code> object</li>
+      <li>Go to <a href="https://github.com/settings/tokens?type=beta" target="_blank" rel="noopener">GitHub → Fine-grained tokens</a></li>
+      <li><strong>Generate new token</strong> → name it "quant-tracker"</li>
+      <li>Under <strong>Repository access</strong>, select <strong>Only select repositories</strong> → pick <strong>quant-tracker</strong></li>
+      <li>Under <strong>Permissions → Repository permissions</strong>, set <strong>Contents</strong> to <strong>Read and write</strong></li>
+      <li>Generate → copy the token</li>
     </ol>
-    <label for="configInput">Paste your firebaseConfig here:</label>
-    <textarea id="configInput" placeholder='{
-  apiKey: "AIza...",
-  authDomain: "your-project.firebaseapp.com",
-  projectId: "your-project",
-  storageBucket: "your-project.appspot.com",
-  messagingSenderId: "123456",
-  appId: "1:123456:web:abc123"
-}'></textarea>
+    <label for="tokenInput">GitHub Token:</label>
+    <input type="text" id="tokenInput" placeholder="github_pat_...">
     <div class="error-msg" id="errorMsg"></div>
-    <div class="success-msg" id="successMsg">Connected! Syncing across all devices.</div>
+    <div class="success-msg" id="successMsg">Connected! Progress will sync across devices.</div>
     <div class="modal-actions">
       <button class="btn btn-secondary" onclick="closeSetup()">Cancel</button>
-      <button class="btn btn-danger" id="disconnectBtn" style="display:none" onclick="disconnect()">Disconnect</button>
-      <button class="btn btn-primary" id="connectBtn" onclick="connectFirebase()">Connect</button>
+      <button class="btn btn-danger" id="disconnectBtn" style="display:none" onclick="disconnectSync()">Disconnect</button>
+      <button class="btn btn-primary" id="connectBtn" onclick="connectSync()">Connect</button>
     </div>
   </div>
 </div>
 
-<script type="module">
-import { initializeApp } from 'https://cdn.jsdelivr.net/npm/firebase@10.12.2/+esm';
-import { getFirestore, doc, setDoc, onSnapshot } from 'https://cdn.jsdelivr.net/npm/firebase@10.12.2/firebase-firestore/+esm';
+<script>
+const OWNER = 'smitsonid';
+const REPO = 'quant-tracker';
+const FILE_PATH = 'progress.json';
+const API = `https://api.github.com/repos/${OWNER}/${REPO}/contents/${FILE_PATH}`;
+const POLL_MS = 60000;
 
 const STAGES = [
-  { id: 1, name: "Foundations", color: "var(--stage1)", hex: "#00b894", weeks: [
+  { id: 1, name: "Foundations", hex: "#00b894", weeks: [
     { w:1, t:"Calculus I & Python Setup", tasks:["Stewart Calculus Ch 1–3: limits, derivatives, chain rule","Install Python, Jupyter, NumPy, Pandas","Automate the Boring Stuff Ch 1–6","Solve 5 LeetCode Easy (arrays, strings)"]},
     { w:2, t:"Calculus II & Python Fluency", tasks:["Stewart Ch 4–7: integrals, techniques of integration","Automate the Boring Stuff Ch 7–12","Build a compound interest calculator in Python","5 LeetCode Easy (hash maps, two pointers)"]},
     { w:3, t:"Multivariable Calculus & Linear Algebra I", tasks:["Stewart Ch 12–14: partial derivatives, multiple integrals","Strang Linear Algebra Ch 1–2: vectors, solving Ax=b","MIT OCW 18.06 Lectures 1–5","Implement matrix operations from scratch in Python"]},
@@ -493,7 +315,7 @@ const STAGES = [
     { w:9, t:"Finance Fundamentals II", tasks:["Hull Ch 6–10: options markets, properties of options","Binomial option pricing model by hand and in code","Put-call parity proofs and examples","Accelerated C++ Ch 9–12"]},
     { w:10, t:"Stage 1 Checkpoint", tasks:["Re-derive Black-Scholes from binomial limit","Green Book Ch 1: 30 probability puzzles timed","Build a full option pricer in Python (binomial tree)","10 LeetCode Medium problems in C++"]}
   ]},
-  { id: 2, name: "Core Quant", color: "var(--stage2)", hex: "#74b9ff", weeks: [
+  { id: 2, name: "Core Quant", hex: "#74b9ff", weeks: [
     { w:11, t:"Discrete Stochastic Calculus", tasks:["Shreve Vol I Ch 1–2: binomial no-arbitrage pricing","Risk-neutral probability, replication","Implement multi-step binomial trees","5 LeetCode Medium (graphs, BFS)"]},
     { w:12, t:"Martingales & Stopping Times", tasks:["Shreve Vol I Ch 3–4: martingales, optimal stopping","American option pricing via backward induction","Code early exercise boundary finder","Green Book: 5 problems per day"]},
     { w:13, t:"Continuous Stochastic Calculus I", tasks:["Shreve Vol II Ch 1–3: Brownian motion, Itô's formula","Derive geometric Brownian motion","Simulate GBM paths in Python and plot","Hull Ch 13–15: Black-Scholes-Merton model"]},
@@ -507,7 +329,7 @@ const STAGES = [
     { w:21, t:"Portfolio Theory", tasks:["Markowitz, CAPM, mean-variance optimization","Implement portfolio optimizer in Python (cvxpy)","Risk parity and Black-Litterman model","10 LeetCode Medium/Hard problems"]},
     { w:22, t:"Stage 2 Checkpoint", tasks:["Build end-to-end exotic option pricer (MC + PDE)","Backtest a simple mean-reversion strategy","Green Book timed drill: 50 problems in 3 hours","Review all Greeks derivations from memory"]}
   ]},
-  { id: 3, name: "Interviews", color: "var(--stage3)", hex: "#a29bfe", weeks: [
+  { id: 3, name: "Interviews", hex: "#a29bfe", weeks: [
     { w:23, t:"Brainteasers I", tasks:["Green Book Ch 1–3: probability, combinatorics","Heard on the Street Ch 1–4","Mental math drills: 2-digit × 2-digit, fast division","Practice Fermi estimation: 3 per day"]},
     { w:24, t:"Brainteasers II", tasks:["Green Book Ch 4–5: stochastic processes, finance","Joshi Interview Book: derivatives pricing questions","Expected-value puzzles under time pressure","2 Fermi estimates per day"]},
     { w:25, t:"Coding Interviews I", tasks:["EPI: arrays, strings, linked lists","10 LeetCode Medium (arrays, hash maps, sliding window)","5 LeetCode Hard (DP)","Implement a limit order book in C++"]},
@@ -517,7 +339,7 @@ const STAGES = [
     { w:29, t:"Behavioral & Fit", tasks:["Research: Jane Street, Citadel, Two Sigma, DE Shaw, HRT","Prepare stories: teamwork, failure, learning quickly","Market making vs stat arb vs systematic macro","2 full mock interviews (brainteaser + coding + fit)"]},
     { w:30, t:"Mock Superday", tasks:["Simulate full superday: 4 rounds back-to-back","Round 1: 45 min brainteasers / probability","Round 2: 45 min coding (LeetCode Hard level)","Round 3: quant finance + Round 4: fit & market talk"]}
   ]},
-  { id: 4, name: "Specialization", color: "var(--stage4)", hex: "#fd79a8", weeks: [
+  { id: 4, name: "Specialization", hex: "#fd79a8", weeks: [
     { w:31, t:"Choose Your Track", tasks:["Derivatives: Gatheral 'Volatility Surface' Ch 1–3","Systematic: Chan 'Quantitative Trading' Ch 1–5","Stat arb: Avellaneda & Lee paper + Pole","HFT: Harris 'Trading and Exchanges' Ch 1–8"]},
     { w:32, t:"Deep Dive I", tasks:["Deriv: local vol, stochastic vol, Heston, calibration","Systematic: backtest framework, Sharpe, drawdown","Stat arb: cointegration, PCA, pairs trading","HFT: microstructure, bid-ask dynamics, Kyle model"]},
     { w:33, t:"Deep Dive II", tasks:["Deriv: exotic pricing (barriers, Asians), smile dynamics","Systematic: execution algorithms, slippage modeling","Stat arb: implement 10 of Kakushadze '101 Alphas'","HFT: Cartea et al Ch 5–8, optimal execution"]},
@@ -529,19 +351,21 @@ const STAGES = [
 
 const TOTAL = STAGES.reduce((s, st) => s + st.weeks.reduce((s2, w) => s2 + w.tasks.length, 0), 0);
 
-// ---- State Management ----
+// ---- State ----
 let state = {};
 let streakData = { count: 0, last: "" };
-let db = null;
-let unsubscribe = null;
-let suppressRemoteUpdate = false;
+let fileSha = null;
+let token = null;
+let pollTimer = null;
+let saving = false;
 
 function loadLocal() { try { return JSON.parse(localStorage.getItem('qt_state') || '{}'); } catch { return {}; } }
 function saveLocal(s) { try { localStorage.setItem('qt_state', JSON.stringify(s)); } catch {} }
 function loadStreakLocal() { try { return JSON.parse(localStorage.getItem('qt_streak') || '{"count":0,"last":""}'); } catch { return {count:0,last:""}; } }
 function saveStreakLocal(s) { try { localStorage.setItem('qt_streak', JSON.stringify(s)); } catch {} }
-function loadConfig() { try { return JSON.parse(localStorage.getItem('qt_firebase')); } catch { return null; } }
-function saveConfig(c) { try { localStorage.setItem('qt_firebase', JSON.stringify(c)); } catch {} }
+function getToken() { try { return localStorage.getItem('qt_gh_token'); } catch { return null; } }
+function setToken(t) { try { localStorage.setItem('qt_gh_token', t); } catch {} }
+function clearToken() { try { localStorage.removeItem('qt_gh_token'); } catch {} }
 
 function today() { return new Date().toISOString().slice(0, 10); }
 
@@ -549,56 +373,87 @@ function bumpStreak() {
   const d = today();
   if (streakData.last === d) return;
   const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
-  if (streakData.last === yesterday) { streakData.count++; } else { streakData.count = 1; }
+  streakData.count = streakData.last === yesterday ? streakData.count + 1 : 1;
   streakData.last = d;
   saveStreakLocal(streakData);
 }
 
-// ---- Firebase Sync ----
-async function initFirebase(config) {
+// ---- GitHub File Sync ----
+async function fetchProgress() {
+  if (!token) return false;
   try {
-    const app = initializeApp(config);
-    db = getFirestore(app);
-
-    const ref = doc(db, 'tracker', 'progress');
-    unsubscribe = onSnapshot(ref, (snap) => {
-      if (suppressRemoteUpdate) return;
-      if (snap.exists()) {
-        const remote = snap.data();
-        if (remote.tasks) {
-          state = remote.tasks;
-          saveLocal(state);
-        }
-        if (remote.streak) {
-          streakData = remote.streak;
-          saveStreakLocal(streakData);
-        }
-        renderAll();
-      }
-    }, () => {
-      setSyncStatus(false);
+    const res = await fetch(API, {
+      headers: { 'Authorization': `Bearer ${token}`, 'Accept': 'application/vnd.github+json' },
+      cache: 'no-store'
     });
-
+    if (!res.ok) return false;
+    const data = await res.json();
+    fileSha = data.sha;
+    const content = JSON.parse(atob(data.content.replace(/\n/g, '')));
+    if (content.tasks) {
+      // Merge: remote wins for keys that exist in remote
+      state = { ...state, ...content.tasks };
+      saveLocal(state);
+    }
+    if (content.streak) {
+      // Keep the higher streak / more recent date
+      if (content.streak.last > streakData.last || (content.streak.last === streakData.last && content.streak.count > streakData.count)) {
+        streakData = content.streak;
+        saveStreakLocal(streakData);
+      }
+    }
     setSyncStatus(true);
-    await pushToCloud();
+    renderAll();
     return true;
-  } catch (e) {
-    console.error('Firebase init failed:', e);
+  } catch {
     setSyncStatus(false);
     return false;
   }
 }
 
-async function pushToCloud() {
-  if (!db) return;
-  suppressRemoteUpdate = true;
+async function pushProgress() {
+  if (!token || saving) return;
+  saving = true;
+  const payload = { tasks: state, streak: streakData, updated: new Date().toISOString() };
+  const content = btoa(unescape(encodeURIComponent(JSON.stringify(payload, null, 2))));
+  const body = { message: 'Update progress', content };
+  if (fileSha) body.sha = fileSha;
+
   try {
-    const ref = doc(db, 'tracker', 'progress');
-    await setDoc(ref, { tasks: state, streak: streakData, updated: new Date().toISOString() }, { merge: true });
-  } catch (e) {
-    console.error('Sync write failed:', e);
+    const res = await fetch(API, {
+      method: 'PUT',
+      headers: {
+        'Authorization': `Bearer ${token}`,
+        'Accept': 'application/vnd.github+json',
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify(body)
+    });
+    if (res.ok) {
+      const data = await res.json();
+      fileSha = data.content.sha;
+      setSyncStatus(true);
+    } else if (res.status === 409) {
+      // Conflict: re-fetch then retry once
+      await fetchProgress();
+      saving = false;
+      return pushProgress();
+    } else {
+      setSyncStatus(false);
+    }
+  } catch {
+    setSyncStatus(false);
   }
-  setTimeout(() => { suppressRemoteUpdate = false; }, 500);
+  saving = false;
+}
+
+function startPolling() {
+  if (pollTimer) clearInterval(pollTimer);
+  pollTimer = setInterval(fetchProgress, POLL_MS);
+}
+
+function stopPolling() {
+  if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
 }
 
 function setSyncStatus(connected) {
@@ -609,25 +464,25 @@ function setSyncStatus(connected) {
     label.textContent = 'Synced';
   } else {
     badge.classList.remove('connected');
-    label.textContent = db ? 'Error' : 'Offline';
+    label.textContent = token ? 'Error' : 'Local only';
   }
 }
 
+// Also sync on tab focus
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && token) fetchProgress();
+});
+
 // ---- Setup Modal ----
 window.showSetup = function() {
-  const modal = document.getElementById('setupModal');
-  const input = document.getElementById('configInput');
+  const input = document.getElementById('tokenInput');
   const connectBtn = document.getElementById('connectBtn');
   const disconnectBtn = document.getElementById('disconnectBtn');
-  const errorMsg = document.getElementById('errorMsg');
-  const successMsg = document.getElementById('successMsg');
+  document.getElementById('errorMsg').style.display = 'none';
+  document.getElementById('successMsg').style.display = 'none';
 
-  errorMsg.style.display = 'none';
-  successMsg.style.display = 'none';
-
-  const existing = loadConfig();
-  if (existing && db) {
-    input.value = JSON.stringify(existing, null, 2);
+  if (token) {
+    input.value = token.slice(0, 12) + '...' + token.slice(-4);
     disconnectBtn.style.display = 'inline-block';
     connectBtn.textContent = 'Reconnect';
   } else {
@@ -635,64 +490,51 @@ window.showSetup = function() {
     disconnectBtn.style.display = 'none';
     connectBtn.textContent = 'Connect';
   }
-
-  modal.classList.add('show');
+  document.getElementById('setupModal').classList.add('show');
 };
 
 window.closeSetup = function() {
   document.getElementById('setupModal').classList.remove('show');
 };
 
-window.connectFirebase = async function() {
-  const raw = document.getElementById('configInput').value.trim();
+window.connectSync = async function() {
+  const raw = document.getElementById('tokenInput').value.trim();
   const errorMsg = document.getElementById('errorMsg');
   const successMsg = document.getElementById('successMsg');
   errorMsg.style.display = 'none';
   successMsg.style.display = 'none';
 
-  let config;
-  try {
-    const cleaned = raw
-      .replace(/^const\s+firebaseConfig\s*=\s*/, '')
-      .replace(/;?\s*$/, '')
-      .replace(/(\w+)\s*:/g, '"$1":')
-      .replace(/'/g, '"')
-      .replace(/,\s*}/g, '}');
-    config = JSON.parse(cleaned);
-  } catch {
-    errorMsg.textContent = 'Could not parse config. Paste the firebaseConfig object from Firebase Console.';
-    errorMsg.style.display = 'block';
-    return;
-  }
-
-  if (!config.apiKey || !config.projectId) {
-    errorMsg.textContent = 'Missing apiKey or projectId. Make sure you copied the full config.';
+  const t = raw.replace(/\.\.\..*/g, '').length < 10 ? token : raw;
+  if (!t || t.length < 10) {
+    errorMsg.textContent = 'Paste your GitHub personal access token.';
     errorMsg.style.display = 'block';
     return;
   }
 
   document.getElementById('connectBtn').textContent = 'Connecting...';
-
-  if (unsubscribe) { unsubscribe(); unsubscribe = null; }
-
-  const ok = await initFirebase(config);
+  token = t;
+  const ok = await fetchProgress();
   if (ok) {
-    saveConfig(config);
+    setToken(t);
+    await pushProgress();
+    startPolling();
     successMsg.style.display = 'block';
-    document.getElementById('connectBtn').textContent = 'Reconnect';
     document.getElementById('disconnectBtn').style.display = 'inline-block';
-    setTimeout(() => { document.getElementById('setupModal').classList.remove('show'); }, 1500);
+    document.getElementById('connectBtn').textContent = 'Reconnect';
+    setTimeout(() => document.getElementById('setupModal').classList.remove('show'), 1200);
   } else {
-    errorMsg.textContent = 'Connection failed. Check your config and that Firestore is enabled in test mode.';
+    token = getToken();
+    errorMsg.textContent = 'Failed. Check the token has Contents read/write on the quant-tracker repo.';
     errorMsg.style.display = 'block';
     document.getElementById('connectBtn').textContent = 'Connect';
   }
 };
 
-window.disconnect = function() {
-  if (unsubscribe) { unsubscribe(); unsubscribe = null; }
-  db = null;
-  localStorage.removeItem('qt_firebase');
+window.disconnectSync = function() {
+  stopPolling();
+  token = null;
+  clearToken();
+  fileSha = null;
   setSyncStatus(false);
   document.getElementById('setupModal').classList.remove('show');
 };
@@ -722,11 +564,10 @@ let openWeek = null;
 function renderStats() {
   const done = getTotal();
   const cw = getCurrentWeek();
-  const weeksCompleted = STAGES.reduce((s, st) => s + st.weeks.filter(w => w.tasks.every((_, i) => state[`${w.w}_${i}`])).length, 0);
-
+  const wksDone = STAGES.reduce((s, st) => s + st.weeks.filter(w => w.tasks.every((_, i) => state[`${w.w}_${i}`])).length, 0);
   document.getElementById('stats').innerHTML = `
     <div class="stat-card"><div class="stat-value" style="color:var(--green)">${done}</div><div class="stat-label">Tasks Done</div></div>
-    <div class="stat-card"><div class="stat-value" style="color:var(--accent2)">${weeksCompleted}</div><div class="stat-label">Weeks Done</div></div>
+    <div class="stat-card"><div class="stat-value" style="color:var(--accent2)">${wksDone}</div><div class="stat-label">Weeks Done</div></div>
     <div class="stat-card"><div class="stat-value" style="color:var(--amber)">${cw}</div><div class="stat-label">Current Wk</div></div>`;
 
   const pct = Math.round(done / TOTAL * 100);
@@ -772,23 +613,19 @@ function renderWeeks() {
           const checked = state[key];
           return `<div class="task-row${checked?' checked':''}">
             <div class="task-cb${checked?' checked':''}" data-key="${key}"></div>
-            <div class="task-text">${task}</div>
-          </div>`;
+            <div class="task-text">${task}</div></div>`;
         }).join('');
       }
       html += `<div class="week-card${allDone?' done':''}${isOpen?' open':''}" data-week="${w.w}">
         <div class="week-top" data-week="${w.w}">
           <div class="week-left">
             <span class="week-num" style="color:${stage.hex}">W${w.w}</span>
-            <span class="week-name">${w.t}</span>
-          </div>
+            <span class="week-name">${w.t}</span></div>
           <div class="week-right">
             <span class="week-progress-pill">${done}/${w.tasks.length}</span>
-            <span class="week-chevron">›</span>
-          </div>
+            <span class="week-chevron">›</span></div>
         </div>
-        <div class="week-tasks">${tasks}</div>
-      </div>`;
+        <div class="week-tasks">${tasks}</div></div>`;
     });
   });
   list.innerHTML = html;
@@ -807,8 +644,8 @@ function renderWeeks() {
       state[cb.dataset.key] = !state[cb.dataset.key];
       saveLocal(state);
       if (state[cb.dataset.key]) bumpStreak();
-      pushToCloud();
       renderAll();
+      pushProgress();
     });
   });
 }
@@ -823,10 +660,12 @@ function renderAll() { renderStats(); renderTabs(); renderWeeks(); renderStreak(
 // ---- Init ----
 state = loadLocal();
 streakData = loadStreakLocal();
+token = getToken();
 renderAll();
 
-const savedConfig = loadConfig();
-if (savedConfig) { initFirebase(savedConfig); }
+if (token) {
+  fetchProgress().then(() => startPolling());
+}
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
